@@ -2,6 +2,7 @@
 
 **DubShift** — бесплатная программа для совместной или одиночной озвучки видео с друзьями.
 
+https://github.com/user-attachments/assets/09a0c457-bd67-4fd1-b913-db1af66e4fc4
 
 ## ✨ Основные возможности
 
@@ -25,17 +26,3 @@
 ## 💬 Обратная связь и идеи
 
 Будем рады вашим предложениям по улучшению программы! Пишите идеи во вкладке **[Issues](../../issues)** или заходите в наше сообщество.
-
-*Created by Discord Server **PIG LAND** [Присоединиться к серверу](https://discord.gg)*
-
-
-<details open>
-<summary><b>🎬 Трейлер программы DubShift</b></summary>
-
-[https://github.com](https://github.com/user-attachments/assets/09a0c457-bd67-4fd1-b913-db1af66e4fc4)
-
-</details>
-
-
-
-
