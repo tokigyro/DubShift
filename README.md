@@ -30,7 +30,13 @@
 *Created by Discord Server **PIG LAND** [Присоединиться к серверу](https://discord.gg)*
 
 
-https://github.com/user-attachments/assets/09a0c457-bd67-4fd1-b913-db1af66e4fc4
+<details open>
+<summary><b>🎬 Трейлер программы DubShift</b></summary>
+
+[https://github.com](https://github.com/user-attachments/assets/09a0c457-bd67-4fd1-b913-db1af66e4fc4)
+
+</details>
+
 
 
 
